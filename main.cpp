@@ -41,6 +41,7 @@ int main() {
     std::cin >> userInput;
     }
     while (userInput == "Y" || userInput == "y");
-    std::cout << "Thanks for playing! Goodbye!\n";
+    std::cout << "Thanks for playing! Enter any key to quit.\n";
+    std::cin >> userInput;
     return 0;
 }
